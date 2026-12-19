@@ -1,0 +1,2 @@
+Versuchsbericht #2025-06 | Thema: Chargenschwankungen bei Post-Industrial-Rezyklat
+Rezyklat-Chargen zeigen eine breitere Streuung beim Schmelzflussindex (MFI) und neigen bei Anteilen ab 25% zu erhöhter Sprödigkeit. Bei kritischen Bauteilen sollten 2-4% Schlagzähmodifikator als Puffer eingeplant werden.

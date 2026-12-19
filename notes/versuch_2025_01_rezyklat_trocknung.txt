@@ -1,0 +1,2 @@
+Versuchsbericht #2025-01 | Thema: PP-Rezyklat (>15%) mit Glasfaser
+Bei Rezepturen mit mehr als 15% Rezyklat-PP in Kombination mit 20-30% Glasfaser traten ohne ausreichende Vortrocknung vereinzelte Blasenbildung und Oberflächenfehler auf. Empfehlung: Rezyklat-Anteil vor der Extrusion mindestens 3 Stunden bei 80 °C vortrocknen.

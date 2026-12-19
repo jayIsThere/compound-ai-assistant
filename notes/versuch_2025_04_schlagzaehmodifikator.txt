@@ -1,0 +1,2 @@
+Versuchsbericht #2025-04 | Thema: Balance Zugfestigkeit vs. Kerbschlagzähigkeit
+Die Zugabe von 6-10% Schlagzähmodifikator (POE) verbessert die Charpy-Kerbschlagzähigkeit deutlich und erfüllt typische Anforderungen für Automobil-Innenraumteile. Gleichzeitig sinkt die Zugfestigkeit; dies kann durch ca. 3-5% zusätzliche Glasfaser kompensiert werden.

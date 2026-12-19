@@ -1,0 +1,2 @@
+Versuchsbericht #2025-03 | Thema: Temperaturführung bei Rezyklat-Compounds
+Extrusionstemperaturen über 230 °C führten bei Rezyklat-Anteilen ab ca. 15% zu thermischem Abbau, leichter Vergilbung, Geruchsbildung und einem messbaren Abfall der Kerbschlagzähigkeit. Empfohlenes Prozessfenster: 215-225 °C.

@@ -1,0 +1,2 @@
+Versuchsbericht #2025-05 | Thema: Verarbeitung bei >30% Glasfaser
+Bei Glasfaseranteilen über 30% steigt der Verschleiß an der Schnecke und die Gefahr von Faserbruch bei zu hoher Schneckendrehzahl. Eine schonende Dosierung über den Seitenbeschicker und moderate Drehzahl sichern die volle Zugfestigkeit.
