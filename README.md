@@ -40,6 +40,11 @@ app.py (Streamlit)  ◀──  rag_local.py (TF-IDF-Suche + Ollama)
 * **Lokales LLM & Suche:** Ollama (`qwen2.5:3b`), TF-IDF (`scikit-learn`), Requests
 * **Oberfläche:** Streamlit
 
+<img width="1463" height="811" alt="스크린샷 2026-12-19 21-47-04" src="https://github.com/user-attachments/assets/715819e7-16ac-41c2-b269-dfbb9ee39308" />
+<img width="1459" height="388" alt="image" src="https://github.com/user-attachments/assets/8c3ff8da-24b9-4aca-a605-ea269a343ba3" />
+
+
+
 ---
 
 ## Lokal ausführen
